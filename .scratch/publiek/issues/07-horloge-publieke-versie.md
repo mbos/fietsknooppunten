@@ -16,7 +16,7 @@
 - [x] Bouwt voor alle gekozen toestellen zonder waarschuwingen; de bestaande tests slagen
 - [x] Een koppelcode met spaties, streepjes of in hoofdletters werkt (test)
 - [x] Door de store-review gekomen en gepubliceerd (geüpload op 13-11-2026, gepubliceerd op 14-11-2026)
-- [x] De maintainer heeft de publieke versie getest. Daarna is de privé-opzet opgeruimd: de beta-app, `API_KEY`, de KV-opslag en de Mac-app (`mac/`). De webapp vervangt de Mac-app (besluit van de maintainer). Ook `CLAUDE.md` en `docs/` zijn bijgewerkt.
+- [x] De maintainer heeft de publieke versie getest. Daarna is de privé-opzet opgeruimd: de beta-app, `API_KEY`, de KV-opslag en de Mac-app (`mac/`). De webapp vervangt de Mac-app (besluit van de maintainer). Ook `AGENTS.md` en `docs/` zijn bijgewerkt.
 
 ## Comments
 
@@ -57,7 +57,7 @@
   - `workers_dev = false` en `preview_urls = false`: `workers.dev` geeft 404, `deboskes.eu` werkt;
   - het secret `API_KEY` en de KV-namespace zijn verwijderd.
   - De overgezette privé-route in D1 verloopt vanzelf na 90 dagen.
-- **Documentatie:** `CLAUDE.md`, `docs/route-format.md`, `docs/security.md`, `docs/knooppuntbestand.md` en `worker/README.md` zijn bijgewerkt.
+- **Documentatie:** `AGENTS.md`, `docs/route-format.md`, `docs/security.md`, `docs/knooppuntbestand.md` en `worker/README.md` zijn bijgewerkt.
 - **Nog door de maintainer:**
   - de beta-app (`23a5602d…`) verwijderen uit de store en van het horloge;
   - eventueel de oude Mac-gegevens weghalen:

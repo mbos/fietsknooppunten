@@ -33,7 +33,7 @@ Documentatie:
 - [`tools/knooppunten/README.md`](tools/knooppunten/README.md): het knooppuntbestand bouwen;
 - [`docs/research/`](docs/research/): het technologie-onderzoek, batterijgebruik en kosten.
 
-`.scratch/` en `.out-of-scope/` bevatten de tickets en de specificatie waarmee het project is gebouwd; het zijn werknotities. Afspraken voor AI-codeerassistenten staan in `CLAUDE.md` en `docs/agents/`.
+`.scratch/` en `.out-of-scope/` bevatten de tickets en de specificatie waarmee het project is gebouwd; het zijn werknotities. Afspraken voor coding agents staan in `AGENTS.md` en `docs/agents/`.
 
 `lokaal.gpx` is een voorbeeldroute (een export uit de ANWB-planner rond Rosmalen). De tests en de testroute van het horloge gebruiken hem.
 
