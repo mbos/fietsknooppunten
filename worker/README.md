@@ -30,10 +30,10 @@ Alles valt binnen het gratis plan van Cloudflare. Boven de daglimieten krijg je 
 Push naar `main` en start de workflow:
 
 ```sh
-gh workflow run knooppunten.yml -f force=true
+gh workflow run knooppunten.yml
 ```
 
-Die bouwt eerst een vers knooppuntbestand (`public/data/` staat niet in git), draait de tests en doet dan `wrangler deploy`. Elke zondag gebeurt dat vanzelf als de OSM-data veranderd is (zie `tools/knooppunten/README.md`).
+Die bouwt eerst een vers knooppuntbestand (`public/data/` staat niet in git), draait de tests en doet dan `wrangler deploy`. Elke zondag gebeurt dat vanzelf (zie `tools/knooppunten/README.md`).
 
 Een nieuwe migratie voer je eenmalig met de hand uit, vóór het uitrollen:
 
