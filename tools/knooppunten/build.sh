@@ -12,7 +12,9 @@ for region in $regions; do
     name=$(basename "$region")
     pbf="$work/$name.osm.pbf"
     # Alleen opnieuw downloaden als Geofabrik een nieuwere versie heeft.
-    curl -sSfL -z "$pbf" -o "$pbf" "https://download.geofabrik.de/$region-latest.osm.pbf"
+    # Bij een netwerkstoring vijf keer opnieuw proberen, met een minuut ertussen.
+    curl -sSfL --connect-timeout 30 --retry 5 --retry-delay 60 --retry-all-errors \
+        -z "$pbf" -o "$pbf" "https://download.geofabrik.de/$region-latest.osm.pbf"
     osmium tags-filter "$pbf" n/rcn_ref r/network=rcn n/place=city,town,village -o "$work/$name.f.pbf" -O
     osmium add-locations-to-ways "$work/$name.f.pbf" -o "$work/$name.l.pbf" -O
     osmium cat "$work/$name.l.pbf" -f opl,locations_on_ways=true -o "$work/$name.opl" -O
