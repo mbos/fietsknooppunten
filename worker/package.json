@@ -13,8 +13,8 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "jsdom": "^31.0.1",
-    "typescript": "7.0.2",
-    "wrangler": "^4.0.0"
+    "jsdom": "^31.3.0",
+    "typescript": "7.1.2",
+    "wrangler": "^4.177.0"
   }
 }
